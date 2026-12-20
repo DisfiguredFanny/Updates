@@ -6,6 +6,15 @@
         <language>en</language>
         <!-- newest release first; added by make-release.sh -->
         <item>
+            <title>Version 4.0 (3129)</title>
+            <pubDate>Sun, 20 Dec 2026 15:31:58 GMT</pubDate>
+            <sparkle:version>3129</sparkle:version>
+            <sparkle:shortVersionString>4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>First draft of Listen Now tab for music<br/><br/>⚠️ Echo is now signed with a certificate: if Echo&#x27;s welcome window asks again for its permissions (Music library, System Audio Recording, notifications) after this update, allow them once more — updates from here on keep them.</p>]]></description>
+            <enclosure url="https://github.com/DisfiguredFanny/Updates/releases/download/echo-4.0-3129/Echo-4.0-3129.zip" type="application/octet-stream" sparkle:edSignature="jr4znfm40X1H0SSt6QqOHZV+BjYBg6N5/wE8ShNrP/ks3wH5jIYqjI7YdzNvWJ6f0/vH69+QPG6kbK4ZR4CaDQ==" length="28400880"/>
+        </item>
+        <item>
             <title>Version 4.0 (3112)</title>
             <pubDate>Sat, 19 Dec 2026 15:21:50 GMT</pubDate>
             <sparkle:version>3112</sparkle:version>
