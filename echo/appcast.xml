@@ -6,6 +6,15 @@
         <language>en</language>
         <!-- newest release first; added by make-release.sh -->
         <item>
+            <title>Version 4.0 (3220)</title>
+            <pubDate>Mon, 21 Dec 2026 19:25:38 GMT</pubDate>
+            <sparkle:version>3220</sparkle:version>
+            <sparkle:shortVersionString>4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>What&#x27;s new:<br/>- Listen Now for music: what you played last, Songs for You, On Repeat and mixes from your own library<br/>- Wade Recommendations: songs, albums and mixes that sound like the ones you love<br/>- Start a Station from any song, and Playlist from This<br/>- A mini player when the window is closed (Settings)<br/>- New Echo Light and Echo Dark themes<br/>- Transcripts for podcasts and audiobooks on macOS Sonoma and Sequoia, and Transcribe Again<br/>- Voice Isolation for each podcast show<br/>- Fixes and polish<br/><br/>⚠️ Echo is now signed with a certificate: if Echo&#x27;s welcome window asks again for its permissions (Music library, System Audio Recording, notifications) after this update, allow them once more — updates from here on keep them.</p>]]></description>
+            <enclosure url="https://github.com/DisfiguredFanny/Updates/releases/download/echo-4.0-3220/Echo-4.0-3220.zip" type="application/octet-stream" sparkle:edSignature="YKE5Gj1nEMGPeM4sGwNzgLI1gD4Iz6oj7WmvJFX21Np+6Ao4J5DfeqnNvZFoWW99rmHDe+dbwoJrucurmAkuBg==" length="68400242"/>
+        </item>
+        <item>
             <title>Version 4.0 (3129)</title>
             <pubDate>Sun, 20 Dec 2026 15:31:58 GMT</pubDate>
             <sparkle:version>3129</sparkle:version>
