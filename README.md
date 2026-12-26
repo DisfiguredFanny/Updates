@@ -51,6 +51,10 @@
 - **Lossless and Hi-Res Lossless** in FLAC and Apple Lossless, along with AAC, MP3, Opus, Ogg Vorbis, WavPack, Monkey's Audio and more.
 - **First Aid** finds missing covers, misspelled artists and other tag problems across your library, and fixes them in the files.
 
+<p align="center">
+  <img src="images/music-playlist.jpg" alt="The Loved playlist, the window in the colours of the playing song's cover, with the song it's playing from beside the list">
+</p>
+
 ## Podcasts
 
 - **Discovery.** Browse trending episodes and the top shows by topic, and subscribe with one click.
