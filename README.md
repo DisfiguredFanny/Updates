@@ -88,7 +88,7 @@
 
 ## Made for Mac
 
-- **AirPlay 2**, with HomePod Sound Glow lighting up as Echo plays.
+- **AirPlay 2 and Sound Glow.** On HomePod, Sound Glow lights up in the colours of the cover, for your music, podcasts and audiobooks alike.
 - **Focus Mode** frosts everything else on your screen and lets the music take over.
 - **Mini Player**, a full-screen **Visualizer**, and cover colours that fill the window.
 - **Light and Dark** appearances, a sidebar or tabs, and a toolbar you arrange yourself.
