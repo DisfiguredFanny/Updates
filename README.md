@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/DisfiguredFanny/Updates/releases/latest/download/Echo_Universal_latest.zip"><b>Download for Mac</b></a>
   &nbsp;·&nbsp;
-  <a href="https://glad.run">Website</a>
+  <a href="https://echo.glad.run">Website</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/DisfiguredFanny/Updates/releases">Release Notes</a>
 </p>
