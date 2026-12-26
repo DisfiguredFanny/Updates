@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <b>New:</b> Sound Glow on HomePod, in the colours of the cover — for music, podcasts and audiobooks.
+</p>
+
+<p align="center">
   <a href="https://github.com/DisfiguredFanny/Updates/releases/latest/download/Echo_Universal_latest.zip"><b>Download for Mac</b></a>
   &nbsp;·&nbsp;
   <a href="https://echo.glad.run">Website</a>
