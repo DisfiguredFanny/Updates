@@ -6,6 +6,15 @@
         <language>en</language>
         <!-- newest release first; added by make-release.sh -->
         <item>
+            <title>Version 4.0 (3904)</title>
+            <pubDate>Wed, 30 Dec 2026 18:44:46 GMT</pubDate>
+            <sparkle:version>3904</sparkle:version>
+            <sparkle:shortVersionString>4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>**Sound Glow on HomePod:** HomePod lights up in the colors of the cover while Echo plays music, podcasts, or audiobooks. It’s on by default. It needs Sound Glow on in the Home app, and Remember last output device off in Settings › Playback.<br/><br/>What&#x27;s new since Echo Beta 4.0 (3899):<br/><br/>Improved<br/>- With Echo Master disconnected, everything in its libraries is greyed out: you can browse it, and it can be played and changed again once it&#x27;s connected<br/>- Playlists, artists, playlist suggestions, Sound Map songs and transcript results are greyed out too when their disk isn&#x27;t connected<br/>- The sidebar begins higher, closer to the window&#x27;s buttons<br/>- The blur at the foot of the Library window is taller and softer<br/><br/>Fixed<br/>- No more short freeze after saving in Edit Tags<br/>- Play with the disk disconnected says why, instead of showing a song that isn&#x27;t there as playing</p><p><b>Opening Echo Beta the first time:</b> macOS may say it can&#x27;t verify Echo, or that Echo is damaged and should be moved to the Trash. Echo isn&#x27;t damaged: it just isn&#x27;t notarized by Apple. Move Echo Beta to Applications, then run this once in Terminal:</p><pre><code>xattr -dr com.apple.quarantine &quot;/Applications/Echo Beta.app&quot;</code></pre><p>If the disk image itself is called damaged and won&#x27;t open, run this first, then open it again:</p><pre><code>xattr -d com.apple.quarantine ~/Downloads/Echo-Beta-*.dmg</code></pre><p></p>]]></description>
+            <enclosure url="https://github.com/DisfiguredFanny/Updates/releases/download/beta-4.0-3904/Echo-Beta-4.0-3904.zip" type="application/octet-stream" sparkle:edSignature="CRD43h2o/xQRp9h/r9547ATuZjvJnZq3qSEhAk8SqF3Z+lxu8nHP1VqBYsWKPzkSONN8T8yAIPIfcymVA/RQDw==" length="77769203"/>
+        </item>
+        <item>
             <title>Version 4.0 (3899)</title>
             <pubDate>Wed, 30 Dec 2026 16:04:04 GMT</pubDate>
             <sparkle:version>3899</sparkle:version>
